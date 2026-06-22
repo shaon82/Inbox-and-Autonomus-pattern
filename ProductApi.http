@@ -1,0 +1,14 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+
+POST http://localhost:8084/product/save
+Content-Type: application/json
+
+{
+  "name": "Product 1",
+  "description": "This is a sample product.",
+  "price": 19.99
+}
